@@ -1,0 +1,16 @@
+# CTCABCE PDF Scraper and Data Mapper Requirements
+
+# Web scraping and automation
+undetected-chromedriver>=3.5.0
+selenium>=4.0.0
+
+# PDF processing
+pdfplumber>=0.10.0
+PyPDF2>=3.0.0
+
+# Data processing
+pandas>=2.0.0
+openpyxl>=3.1.0
+
+# Excel writing
+xlsxwriter>=3.1.0
